@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="H2eau — concept de site non officiel">
+  <rect width="1200" height="630" fill="#081827" />
+  <circle cx="1020" cy="110" r="260" fill="#087dc1" opacity="0.18" />
+  <path d="M190 170C190 170 120 252 120 303A70 70 0 0 0 260 303C260 252 190 170 190 170Z" fill="#087dc1" />
+  <text x="300" y="300" font-family="system-ui, sans-serif" font-size="96" font-weight="800" fill="#ffffff">H2eau</text>
+  <text x="304" y="360" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#38bdf8">Plomberie · recherche de fuite · Amiens</text>
+  <text x="120" y="540" font-family="system-ui, sans-serif" font-size="26" font-weight="600" fill="#cbd0d8">Concept de site – démonstration non officielle réalisée par Cantrelle Studio</text>
+</svg>
